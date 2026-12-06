@@ -6,10 +6,12 @@ Common targets are:
 	DISTRO:SYSTEM_IMAGE
 
 	emmc:emmc-wic
+	emmc:underview-devel # SDK
 
 Common Commands are:
 
 	bitbake emmc-wic
+	bitbake underview-devel # SDK
 
 You can also run generated qemu images with a command like 'runqemu qemux86-64'.
 
