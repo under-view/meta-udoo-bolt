@@ -14,6 +14,9 @@ Useful notes can be found on the [wiki page](https://github.com/under-view/meta-
 * URI: https://github.com/under-view/meta-amd-embed
     * branch: master
     * revision: HEAD
+* URI: https://github.com/under-view/meta-underview
+    * branch: master
+    * revision: HEAD
 
 ## Build
 
