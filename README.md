@@ -51,6 +51,7 @@ $ bitbake emmc-wic
 
 ```bash
 $ bitbake-layers add-layer ../meta-amd-embed
+$ bitbake-layers add-layer ../meta-underview
 $ bitbake-layers add-layer ../meta-udoo-bolt
 
 # Emmc wic may be built standalone
