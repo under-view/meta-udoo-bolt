@@ -4,6 +4,7 @@
 	<remote name="origin" revision="master" fetch="ssh://git@github.com" />
 	<project path="sources/meta-amd-embed" name="under-view/meta-amd-embed" remote="origin" />
 	<project path="sources/meta-udoo-bolt" name="under-view/meta-udoo-bolt" remote="origin" />
+	<project path="sources/meta-underview" name="under-view/meta-underview" remote="origin" />
 
 	<remote name="git-oe-org" revision="master" fetch="https://git.openembedded.org/" />
 	<project path="sources/bitbake" name="bitbake" remote="git-oe-org" />
